@@ -1,0 +1,179 @@
+{
+  "sourceRepository": "leetcode-company-wise-problems-main",
+  "sourceUpdatedDate": "2025-06-01",
+  "generatedAt": "2026-12-22T04:56:29.279Z",
+  "periodDefinitions": [
+    {
+      "key": "30d",
+      "label": "Thirty Days",
+      "bit": 1
+    },
+    {
+      "key": "3m",
+      "label": "Three Months",
+      "bit": 2
+    },
+    {
+      "key": "6m",
+      "label": "Six Months",
+      "bit": 4
+    },
+    {
+      "key": "gt6m",
+      "label": "More Than Six Months",
+      "bit": 8
+    },
+    {
+      "key": "all",
+      "label": "All",
+      "bit": 16
+    }
+  ],
+  "acceptanceRateNormalization": {
+    "rawMin": 0.0013448184468592631,
+    "rawMax": 0.009476266242376028,
+    "scaleFactor": 10000,
+    "note": "Raw CSV Acceptance Rate values are in [0, 0.01] range (e.g., 0.005804 for Two Sum = 58.0%). Multiplied by 10,000 to normalize to percentage (0-100%)."
+  },
+  "counts": {
+    "totalCompanyFolders": 470,
+    "validCompanies": 423,
+    "emptyCompanies": 47,
+    "totalCsvFiles": 2350,
+    "emptySourceFiles": 1227,
+    "rawRecords": 36347,
+    "uniqueQuestions": 3396,
+    "duplicatesRemoved": 32951,
+    "companyQuestionAssociations": 16922,
+    "topics": 174,
+    "missingTopicQuestions": 42,
+    "multiCompanyQuestions": 2377,
+    "multiPeriodQuestions": 2668,
+    "missingUrlCount": 0,
+    "invalidUrlCount": 0,
+    "unknownDifficultyCount": 0,
+    "difficultyTotals": {
+      "Easy": 813,
+      "Medium": 1808,
+      "Hard": 775,
+      "Unknown": 0
+    }
+  },
+  "periodDistribution": [
+    {
+      "key": "30d",
+      "label": "Thirty Days",
+      "totalFiles": 470,
+      "nonEmptyFiles": 48,
+      "rawRows": 469,
+      "uniqueQuestions": 291
+    },
+    {
+      "key": "3m",
+      "label": "Three Months",
+      "totalFiles": 470,
+      "nonEmptyFiles": 111,
+      "rawRows": 1952,
+      "uniqueQuestions": 814
+    },
+    {
+      "key": "6m",
+      "label": "Six Months",
+      "totalFiles": 470,
+      "nonEmptyFiles": 173,
+      "rawRows": 3750,
+      "uniqueQuestions": 1272
+    },
+    {
+      "key": "gt6m",
+      "label": "More Than Six Months",
+      "totalFiles": 470,
+      "nonEmptyFiles": 369,
+      "rawRows": 13278,
+      "uniqueQuestions": 2576
+    },
+    {
+      "key": "all",
+      "label": "All",
+      "totalFiles": 470,
+      "nonEmptyFiles": 422,
+      "rawRows": 16898,
+      "uniqueQuestions": 3396
+    }
+  ],
+  "rawHeaders": [
+    "difficulty|title|frequency|acceptance rate|link|topics"
+  ],
+  "idCollisions": [],
+  "unexpectedFiles": [],
+  "emptyCompaniesList": [
+    "Bentley Systems",
+    "BharatPe",
+    "BILL Holdings",
+    "Blizzard",
+    "Block",
+    "BP",
+    "Brex",
+    "CEDCOSS",
+    "Celigo",
+    "Circle",
+    "Coforge",
+    "ConsultAdd",
+    "Coveo",
+    "Credit Karma",
+    "CTC",
+    "Devtron",
+    "DXC Technology",
+    "Electronic Arts",
+    "Fastenal",
+    "Genpact",
+    "Gojek",
+    "Graviton",
+    "Hertz",
+    "Highspot",
+    "Hiver",
+    "INDmoney",
+    "Informatica",
+    "J.P. Morgan",
+    "Komprise",
+    "Licious",
+    "Miro",
+    "Mobileye",
+    "Mountblue",
+    "MSCI",
+    "NinjaCart",
+    "Notion",
+    "Opendoor",
+    "Palantir Technologies",
+    "QBurst",
+    "Roche",
+    "Tejas Networks",
+    "Turo",
+    "Vanguard",
+    "WatchGuard",
+    "WinZO",
+    "Yext",
+    "Zillow"
+  ],
+  "invalidUrlSamples": [],
+  "acceptanceRateStats": {
+    "count": 36347,
+    "rawMin": 0.0013448184468592631,
+    "rawMax": 0.009476266242376028,
+    "countGt001": 0,
+    "countGt1": 0
+  },
+  "crossValidationWithAnalysisPackage": {
+    "allUniqueCsvRows": 3396,
+    "uniqueSlugsInAnalysis": 3396,
+    "onlyInRawCount": 0,
+    "onlyInRawSamples": [],
+    "onlyInAnalysisCount": 0,
+    "onlyInAnalysisSamples": [],
+    "companyStatsRows": 470,
+    "activeCompaniesInAnalysis": 423,
+    "emptyCompaniesInAnalysis": 47,
+    "companyUniqueCountMismatches": [],
+    "companyUniqueCountMismatchTotal": 0
+  }
+}

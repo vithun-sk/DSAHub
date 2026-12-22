@@ -1,0 +1,471 @@
+Company,Raw_Entries,Unique_Questions,Duplicate_Entries,Unique_Only_To_This_Company,Shared_With_Other_Companies,Number_of_CSV_Files,Number_of_Subfolders
+AMD,32,17,15,0,17,5,0
+AQR Capital Management,6,3,3,0,3,5,0
+Accenture,204,101,103,4,97,5,0
+Accolite,32,17,15,2,15,5,0
+Acko,8,4,4,0,4,5,0
+Activision,5,3,2,0,3,5,0
+Adobe,275,147,128,8,139,5,0
+Affirm,19,10,9,0,10,5,0
+Agoda,84,38,46,2,36,5,0
+Airbnb,100,62,38,5,57,5,0
+Airbus SE,5,4,1,2,2,5,0
+Airtel,10,6,4,1,5,5,0
+Airwallex,4,3,1,0,3,5,0
+Akamai,25,15,10,0,15,5,0
+Akuna Capital,25,18,7,2,16,5,0
+Alibaba,6,5,1,3,2,5,0
+Altimetrik,10,5,5,1,4,5,0
+Amadeus,2,1,1,0,1,5,0
+Amazon,4941,2015,2926,204,1811,5,0
+Amdocs,7,5,2,1,4,5,0
+American Express,48,28,20,3,25,5,0
+Analytics quotient,2,2,0,2,0,5,0
+Anduril,133,56,77,0,56,5,0
+Aon,4,3,1,0,3,5,0
+Apollo.io,4,2,2,0,2,5,0
+AppDynamics,2,2,0,0,2,5,0
+AppFolio,5,3,2,0,3,5,0
+Apple,603,282,321,4,278,5,0
+Applied Intuition,20,10,10,0,10,5,0
+Arcesium,26,14,12,1,13,5,0
+Arista Networks,72,37,35,0,37,5,0
+Asana,8,5,3,0,5,5,0
+Atlassian,109,57,52,0,57,5,0
+Attentive,9,4,5,0,4,5,0
+Audible,9,6,3,1,5,5,0
+Aurora,18,10,8,0,10,5,0
+Autodesk,55,32,23,1,31,5,0
+Avalara,1,1,0,1,0,5,0
+Avito,16,8,8,0,8,5,0
+Axon,17,8,9,0,8,5,0
+BILL Holdings,0,0,0,0,0,5,0
+BNY Mellon,36,18,18,1,17,5,0
+BP,0,0,0,0,0,5,0
+Baidu,10,10,0,0,10,5,0
+Bank of America,7,3,4,0,3,5,0
+Barclays,34,19,15,2,17,5,0
+Bentley Systems,0,0,0,0,0,5,0
+BharatPe,0,0,0,0,0,5,0
+BitGo,25,13,12,0,13,5,0
+BlackRock,26,10,16,0,10,5,0
+BlackStone,4,2,2,0,2,5,0
+Blizzard,0,0,0,0,0,5,0
+Block,0,0,0,0,0,5,0
+Bloomberg,2917,1239,1678,17,1222,5,0
+Bolt,8,5,3,0,5,5,0
+Booking.com,31,17,14,3,14,5,0
+Bosch,2,1,1,0,1,5,0
+Box,14,7,7,0,7,5,0
+Braze,2,1,1,0,1,5,0
+Brex,0,0,0,0,0,5,0
+Bridgewater Associates,3,2,1,1,1,5,0
+ByteDance,112,59,53,1,58,5,0
+CARS24,4,2,2,0,2,5,0
+CEDCOSS,0,0,0,0,0,5,0
+CME Group,7,2,5,0,2,5,0
+CRED,4,2,2,0,2,5,0
+CTC,0,0,0,0,0,5,0
+CVENT,2,1,1,0,1,5,0
+Cadence,6,4,2,0,4,5,0
+Canonical,3,2,1,0,2,5,0
+Capgemini,63,33,30,0,33,5,0
+Capital One,135,61,74,1,60,5,0
+Careem,8,4,4,0,4,5,0
+Cashfree,9,6,3,0,6,5,0
+Celigo,0,0,0,0,0,5,0
+Chewy,9,5,4,0,5,5,0
+Chime,8,3,5,0,3,5,0
+Circle,0,0,0,0,0,5,0
+Cisco,140,77,63,1,76,5,0
+Citadel,156,75,81,4,71,5,0
+Citigroup,13,7,6,0,7,5,0
+Citrix,4,4,0,0,4,5,0
+Clari,4,3,1,1,2,5,0
+Cleartrip,2,1,1,0,1,5,0
+Cloudera,2,2,0,0,2,5,0
+Cloudflare,22,11,11,0,11,5,0
+Coforge,0,0,0,0,0,5,0
+Cognizant,100,51,49,1,50,5,0
+Cohesity,10,5,5,0,5,5,0
+Coinbase,20,11,9,0,11,5,0
+Comcast,12,6,6,0,6,5,0
+Commvault,5,3,2,0,3,5,0
+Compass,17,7,10,0,7,5,0
+Confluent,17,9,8,1,8,5,0
+ConsultAdd,0,0,0,0,0,5,0
+Coupang,90,48,42,0,48,5,0
+Coursera,11,9,2,0,9,5,0
+Coveo,0,0,0,0,0,5,0
+Credit Karma,0,0,0,0,0,5,0
+Criteo,21,10,11,0,10,5,0
+CrowdStrike,23,12,11,0,12,5,0
+Cruise,3,2,1,0,2,5,0
+CureFit,1,1,0,0,1,5,0
+DE Shaw,198,107,91,14,93,5,0
+DP world,21,11,10,0,11,5,0
+DRW,4,3,1,2,1,5,0
+DXC Technology,0,0,0,0,0,5,0
+Darwinbox,8,4,4,0,4,5,0
+Databricks,53,25,28,0,25,5,0
+Datadog,26,13,13,0,13,5,0
+Dataminr,2,2,0,0,2,5,0
+Delhivery,6,3,3,0,3,5,0
+Deliveroo,6,3,3,0,3,5,0
+Dell,27,14,13,0,14,5,0
+Deloitte,81,40,41,1,39,5,0
+DeltaX,1,1,0,0,1,5,0
+Deutsche Bank,28,19,9,4,15,5,0
+DevRev,13,5,8,0,5,5,0
+Devsinc,1,1,0,0,1,5,0
+Devtron,0,0,0,0,0,5,0
+Directi,8,8,0,0,8,5,0
+Disney,14,9,5,0,9,5,0
+Docusign,53,28,25,0,28,5,0
+DoorDash,133,69,64,2,67,5,0
+Dream11,20,11,9,0,11,5,0
+Dropbox,26,22,4,2,20,5,0
+Druva,1,1,0,0,1,5,0
+Dunzo,8,7,1,1,6,5,0
+Duolingo,9,5,4,1,4,5,0
+EPAM Systems,108,52,56,0,52,5,0
+EY,7,3,4,0,3,5,0
+EarnIn,8,4,4,0,4,5,0
+Edelweiss Group,1,1,0,0,1,5,0
+Electronic Arts,0,0,0,0,0,5,0
+Epic Systems,33,16,17,0,16,5,0
+Expedia,117,68,49,3,65,5,0
+FPT,2,2,0,0,2,5,0
+FactSet,9,6,3,0,6,5,0
+Faire,13,6,7,0,6,5,0
+Fastenal,0,0,0,0,0,5,0
+Fidelity,9,5,4,1,4,5,0
+Fiverr,2,1,1,0,1,5,0
+Flexera,2,2,0,0,2,5,0
+Flexport,13,7,6,0,7,5,0
+Flipkart,182,93,89,3,90,5,0
+Fortinet,8,4,4,0,4,5,0
+Freecharge,3,2,1,0,2,5,0
+FreshWorks,18,10,8,0,10,5,0
+GE Digital,5,3,2,0,3,5,0
+GE Healthcare,5,3,2,0,3,5,0
+GSA Capital,2,1,1,0,1,5,0
+GSN Games,5,5,0,3,2,5,0
+Gameskraft,5,3,2,1,2,5,0
+Garmin,8,4,4,0,4,5,0
+Geico,31,16,15,0,16,5,0
+General Motors,27,14,13,1,13,5,0
+Genpact,0,0,0,0,0,5,0
+GoDaddy,11,6,5,0,6,5,0
+Gojek,0,0,0,0,0,5,0
+Goldman Sachs,502,246,256,10,236,5,0
+Google,5635,2324,3311,306,2018,5,0
+Grab,26,17,9,2,15,5,0
+Grammarly,64,27,37,0,27,5,0
+Graviton,0,0,0,0,0,5,0
+Groupon,3,2,1,0,2,5,0
+Groww,14,7,7,1,6,5,0
+Grubhub,4,2,2,0,2,5,0
+Guidewire,13,6,7,2,4,5,0
+Gusto,10,5,5,0,5,5,0
+HCL,38,17,21,0,17,5,0
+HP,9,5,4,0,5,5,0
+HPE,5,3,2,0,3,5,0
+HSBC,14,7,7,0,7,5,0
+Harness,12,6,6,0,6,5,0
+HashedIn,55,28,27,3,25,5,0
+Hertz,0,0,0,0,0,5,0
+HiLabs,1,1,0,1,0,5,0
+Highspot,0,0,0,0,0,5,0
+Hive,12,6,6,0,6,5,0
+Hiver,0,0,0,0,0,5,0
+Honeywell,5,3,2,0,3,5,0
+Hotstar,3,2,1,0,2,5,0
+Houzz,2,2,0,1,1,5,0
+Huawei,22,13,9,0,13,5,0
+Hubspot,20,10,10,0,10,5,0
+Hudson River Trading,20,16,4,3,13,5,0
+Hulu,5,5,0,1,4,5,0
+IBM,337,166,171,10,156,5,0
+IIT Bombay,1,1,0,0,1,5,0
+IMC,10,5,5,0,5,5,0
+INDmoney,0,0,0,0,0,5,0
+IVP,4,2,2,2,0,5,0
+IXL,31,17,14,1,16,5,0
+InMobi,28,13,15,1,12,5,0
+Indeed,5,5,0,2,3,5,0
+Info Edge,13,7,6,2,5,5,0
+Informatica,0,0,0,0,0,5,0
+Infosys,581,254,327,16,238,5,0
+Instacart,18,9,9,0,9,5,0
+Intel,27,15,12,1,14,5,0
+Intuit,108,56,52,5,51,5,0
+J.P. Morgan,0,0,0,0,0,5,0
+Jane Street,26,14,12,2,12,5,0
+Jump Trading,4,2,2,0,2,5,0
+Juniper Networks,2,1,1,0,1,5,0
+Juspay,40,19,21,3,16,5,0
+KLA,16,8,8,0,8,5,0
+Kakao,2,2,0,2,0,5,0
+Karat,20,10,10,0,10,5,0
+Komprise,0,0,0,0,0,5,0
+LINE,4,2,2,0,2,5,0
+LTI,17,10,7,0,10,5,0
+Larsen & Toubro,4,3,1,1,2,5,0
+Lendingkart Technologies,1,1,0,1,0,5,0
+Lenskart,2,1,1,0,1,5,0
+Licious,0,0,0,0,0,5,0
+Liftoff,8,4,4,0,4,5,0
+LinkedIn,352,171,181,9,162,5,0
+LiveRamp,8,6,2,0,6,5,0
+Lowe's,8,5,3,1,4,5,0
+Lucid,10,6,4,0,6,5,0
+Luxoft,2,1,1,0,1,5,0
+Lyft,51,25,26,0,25,5,0
+MAQ Software,9,5,4,0,5,5,0
+MSCI,0,0,0,0,0,5,0
+Machine Zone,2,2,0,1,1,5,0
+MakeMyTrip,22,13,9,1,12,5,0
+Mapbox,1,1,0,0,1,5,0
+Mastercard,29,14,15,0,14,5,0
+MathWorks,47,27,20,2,25,5,0
+McKinsey,3,3,0,0,3,5,0
+Media.net,65,39,26,8,31,5,0
+Meesho,69,36,33,2,34,5,0
+Mercari,8,6,2,0,6,5,0
+Meta,3182,1396,1786,55,1341,5,0
+Microsoft,3171,1371,1800,53,1318,5,0
+Microstrategy,15,8,7,0,8,5,0
+Millennium,19,10,9,0,10,5,0
+MindTree,5,3,2,1,2,5,0
+Mindtickle,5,4,1,1,3,5,0
+Miro,0,0,0,0,0,5,0
+Mitsogo,10,10,0,7,3,5,0
+Mixpanel,4,2,2,0,2,5,0
+Mobileye,0,0,0,0,0,5,0
+Moengage,1,1,0,1,0,5,0
+Moloco,21,12,9,0,12,5,0
+MongoDB,55,25,30,1,24,5,0
+Morgan Stanley,110,60,50,3,57,5,0
+Mountblue,0,0,0,0,0,5,0
+Moveworks,14,6,8,0,6,5,0
+Myntra,33,17,16,0,17,5,0
+NCR,6,3,3,0,3,5,0
+Nagarro,13,8,5,1,7,5,0
+National Instruments,1,1,0,0,1,5,0
+National Payments Corporation of India,2,2,0,0,2,5,0
+Navan,6,3,3,0,3,5,0
+Navi,5,3,2,0,3,5,0
+NetApp,24,12,12,0,12,5,0
+NetEase,3,2,1,0,2,5,0
+Netflix,58,28,30,0,28,5,0
+Netskope,14,7,7,0,7,5,0
+Netsuite,2,2,0,0,2,5,0
+Nextdoor,6,3,3,0,3,5,0
+Niantic,4,2,2,0,2,5,0
+Nielsen,10,4,6,0,4,5,0
+Nike,11,6,5,0,6,5,0
+NinjaCart,0,0,0,0,0,5,0
+Nokia,22,11,11,0,11,5,0
+Nordstrom,6,3,3,1,2,5,0
+Notion,0,0,0,0,0,5,0
+Nuro,26,13,13,0,13,5,0
+Nutanix,129,70,59,5,65,5,0
+Nvidia,272,131,141,0,131,5,0
+Nykaa,8,4,4,0,4,5,0
+OKX,2,1,1,0,1,5,0
+Odoo,4,3,1,0,3,5,0
+Okta,42,23,19,1,22,5,0
+Ola Cabs,24,24,0,0,24,5,0
+OpenAI,40,18,22,0,18,5,0
+Opendoor,0,0,0,0,0,5,0
+Optiver,18,7,11,1,6,5,0
+Optum,10,6,4,1,5,5,0
+Oracle,569,282,287,6,276,5,0
+Otter.ai,4,2,2,0,2,5,0
+Ozon,25,12,13,0,12,5,0
+Palantir Technologies,0,0,0,0,0,5,0
+Palo Alto Networks,96,50,46,0,50,5,0
+Patreon,8,4,4,0,4,5,0
+PayPal,173,93,80,4,89,5,0
+PayPay,15,10,5,0,10,5,0
+PayU,1,1,0,0,1,5,0
+Paycom,2,1,1,0,1,5,0
+Paytm,41,25,16,4,21,5,0
+Peloton,4,2,2,0,2,5,0
+PhonePe,180,92,88,2,90,5,0
+Pinterest,95,41,54,1,40,5,0
+Pocket Gems,15,15,0,0,15,5,0
+Point72,7,6,1,2,4,5,0
+Pony.ai,4,4,0,1,3,5,0
+PornHub,20,11,9,0,11,5,0
+Poshmark,5,4,1,0,4,5,0
+Postmates,3,3,0,0,3,5,0
+PubMatic,4,2,2,0,2,5,0
+Publicis Sapient,15,9,6,1,8,5,0
+Pure Storage,16,8,8,0,8,5,0
+Pwc,11,7,4,0,7,5,0
+QBurst,0,0,0,0,0,5,0
+Qualcomm,103,52,51,1,51,5,0
+Qualtrics,9,5,4,0,5,5,0
+Quora,25,19,6,2,17,5,0
+RBC,4,2,2,0,2,5,0
+Rakuten,14,8,6,0,8,5,0
+Reddit,7,4,3,1,3,5,0
+Remitly,10,5,5,0,5,5,0
+Revolut,20,10,10,0,10,5,0
+Riot Games,7,4,3,0,4,5,0
+Ripple,12,6,6,0,6,5,0
+Rippling,63,30,33,0,30,5,0
+Rivian,16,8,8,0,8,5,0
+Robinhood,24,15,9,0,15,5,0
+Roblox,124,58,66,1,57,5,0
+Roche,0,0,0,0,0,5,0
+Rokt,12,6,6,0,6,5,0
+Roku,33,18,15,0,18,5,0
+Rubrik,56,32,24,5,27,5,0
+SAP,62,34,28,1,33,5,0
+SIG,20,10,10,0,10,5,0
+SOTI,2,1,1,0,1,5,0
+Salesforce,385,196,189,12,184,5,0
+Samsara,4,3,1,0,3,5,0
+Samsung,93,55,38,4,51,5,0
+Scale AI,2,1,1,0,1,5,0
+Sentry,2,1,1,0,1,5,0
+ServiceNow,124,65,59,2,63,5,0
+ShareChat,2,2,0,0,2,5,0
+Shopee,12,7,5,0,7,5,0
+Shopify,9,4,5,0,4,5,0
+Siemens,41,22,19,1,21,5,0
+Sigmoid,28,15,13,0,15,5,0
+Slice,2,1,1,0,1,5,0
+Smartsheet,2,1,1,0,1,5,0
+Snap,146,83,63,3,80,5,0
+Snapdeal,1,1,0,0,1,5,0
+Snowflake,204,100,104,4,96,5,0
+SoFi,26,14,12,0,14,5,0
+Societe Generale,3,2,1,0,2,5,0
+Softwire,3,2,1,0,2,5,0
+Sony,9,5,4,1,4,5,0
+SoundHound,2,2,0,1,1,5,0
+Splunk,16,8,8,0,8,5,0
+Spotify,33,15,18,2,13,5,0
+Sprinklr,73,45,28,9,36,5,0
+Squarepoint Capital,66,29,37,0,29,5,0
+Squarespace,10,5,5,0,5,5,0
+StackAdapt,6,3,3,0,3,5,0
+Stackline,4,2,2,0,2,5,0
+Stripe,22,12,10,0,12,5,0
+Sumo Logic,3,2,1,0,2,5,0
+Swiggy,70,35,35,0,35,5,0
+Synopsys,2,1,1,0,1,5,0
+Tanium,4,2,2,0,2,5,0
+Target,12,6,6,0,6,5,0
+Tech Mahindra,3,2,1,0,2,5,0
+Tejas Networks,0,0,0,0,0,5,0
+Tekion,51,28,23,0,28,5,0
+Tencent,4,3,1,1,2,5,0
+Teradata,23,8,15,1,7,5,0
+Tesco,4,2,2,0,2,5,0
+Tesla,81,40,41,0,40,5,0
+Texas Instruments,6,3,3,0,3,5,0
+The Trade Desk,9,6,3,0,6,5,0
+Thomson Reuters,2,2,0,0,2,5,0
+ThoughtWorks,5,3,2,1,2,5,0
+ThousandEyes,4,2,2,0,2,5,0
+Tiger Analytics,5,3,2,0,3,5,0
+TikTok,651,317,334,6,311,5,0
+Tinder,5,3,2,0,3,5,0
+Tinkoff,34,19,15,1,18,5,0
+Toast,10,5,5,0,5,5,0
+Toptal,4,3,1,0,3,5,0
+Tower Research Capital,9,4,5,0,4,5,0
+Trexquant,6,4,2,0,4,5,0
+Trilogy,8,6,2,3,3,5,0
+Tripadvisor,11,5,6,0,5,5,0
+TuSimple,4,4,0,2,2,5,0
+Turing,55,29,26,1,28,5,0
+Turo,0,0,0,0,0,5,0
+Turvo,2,2,0,0,2,5,0
+Twilio,20,11,9,0,11,5,0
+Twitch,11,7,4,2,5,5,0
+Two Sigma,31,20,11,0,20,5,0
+UBS,7,4,3,0,4,5,0
+UKG,22,11,11,1,10,5,0
+USAA,6,3,3,0,3,5,0
+Uber,610,336,274,22,314,5,0
+UiPath,22,13,9,1,12,5,0
+Unity,4,2,2,0,2,5,0
+Upstart,14,6,8,0,6,5,0
+Urban Company,11,6,5,0,6,5,0
+VK,24,12,12,0,12,5,0
+VMware,7,5,2,2,3,5,0
+Valve,7,4,3,1,3,5,0
+Vanguard,0,0,0,0,0,5,0
+Veeva Systems,2,1,1,0,1,5,0
+Verily,11,5,6,0,5,5,0
+Veritas,1,1,0,0,1,5,0
+Verkada,34,17,17,0,17,5,0
+Vimeo,9,5,4,1,4,5,0
+Virtu Financial,20,9,11,4,5,5,0
+Virtusa,11,6,5,1,5,5,0
+Visa,292,150,142,3,147,5,0
+Walmart Labs,267,135,132,6,129,5,0
+Warnermedia,7,5,2,1,4,5,0
+WatchGuard,0,0,0,0,0,5,0
+Wayfair,24,17,7,2,15,5,0
+Waymo,57,28,29,0,28,5,0
+WeRide,19,10,9,0,10,5,0
+Wealthfront,1,1,0,1,0,5,0
+Wells Fargo,40,20,20,0,20,5,0
+Western Digital,2,1,1,0,1,5,0
+Whatnot,25,11,14,0,11,5,0
+WinZO,0,0,0,0,0,5,0
+Wipro,34,18,16,0,18,5,0
+Wise,10,6,4,0,6,5,0
+Wish,6,5,1,1,4,5,0
+Wissen Technology,21,11,10,0,11,5,0
+Wix,66,51,15,0,51,5,0
+Workday,10,5,5,0,5,5,0
+Works Applications,4,4,0,0,4,5,0
+WorldQuant,7,4,3,0,4,5,0
+X,54,51,3,3,48,5,0
+Yahoo,42,30,12,1,29,5,0
+Yandex,265,120,145,1,119,5,0
+Yelp,31,28,3,2,26,5,0
+Yext,0,0,0,0,0,5,0
+ZS Associates,9,5,4,0,5,5,0
+ZScaler,27,16,11,2,14,5,0
+Zalando,3,2,1,0,2,5,0
+Zendesk,2,2,0,1,1,5,0
+Zenefits,21,21,0,0,21,5,0
+Zepto,9,5,4,0,5,5,0
+Zeta,53,27,26,1,26,5,0
+Zillow,0,0,0,0,0,5,0
+ZipRecruiter,2,1,1,0,1,5,0
+Zluri,2,2,0,2,0,5,0
+Zoho,282,144,138,2,142,5,0
+Zomato,54,30,24,2,28,5,0
+Zoom,6,4,2,0,4,5,0
+Zoox,12,6,6,0,6,5,0
+Zopsmart,29,14,15,1,13,5,0
+Zynga,4,2,2,0,2,5,0
+athenahealth,9,5,4,1,4,5,0
+blinkit,6,3,3,0,3,5,0
+carwale,5,3,2,0,3,5,0
+ciena,5,3,2,1,2,5,0
+eBay,126,67,59,0,67,5,0
+fourkites,3,3,0,1,2,5,0
+instabase,4,2,2,0,2,5,0
+jio,8,4,4,0,4,5,0
+josh technology,68,34,34,0,34,5,0
+opentext,13,7,6,1,6,5,0
+oyo,16,8,8,0,8,5,0
+peak6,2,2,0,1,1,5,0
+persistent systems,14,7,7,0,7,5,0
+razorpay,18,11,7,0,11,5,0
+redbus,1,1,0,0,1,5,0
+smartnews,2,1,1,0,1,5,0
+tcs,590,264,326,3,261,5,0
+thoughtspot,14,5,9,1,4,5,0
+zeta suite,1,1,0,0,1,5,0

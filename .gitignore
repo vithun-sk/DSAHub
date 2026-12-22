@@ -1,0 +1,24 @@
+# Dependencies
+node_modules
+dist
+dist-ssr
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Local env
+.env
+.env.*
+!.env.example
+
+# Extracted raw source files (keep archives/ preserved)
+data-source/repo/
+.claude/
+review
